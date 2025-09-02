@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Meu Site Semântico</h1>
+        <nav>
+            <ul>
+                <li><a href="#boas-vindas">Boas-Vindas</a></li>
+                <li><a href="#noticias">Notícias</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="boas-vindas">
+            <h2>Bem-vindo ao nosso site!</h2>
+            <p>Aqui você encontra as últimas notícias e informações importantes sobre tecnologia.</p>
+        </section>
+
+        <section id="noticias">
+            <h2>Últimas Notícias</h2>
+            <article>
+                <h3>Novo Framework CSS Lançado</h3>
+                <p>A comunidade de desenvolvedores celebra o lançamento de um novo framework que promete revolucionar a forma como estilizamos páginas web.</p>
+            </article>
+            <article>
+                <h3>Inteligência Artificial na Programação</h3>
+                <p>Descubra como a IA está sendo utilizada para auxiliar programadores, otimizando o fluxo de trabalho e corrigindo bugs.</p>
+            </article>
+        </section>
+
+        <aside>
+            <h3>Links Relacionados</h3>
+            <ul>
+                <li><a href="https://developer.mozilla.org/pt-BR/" target="_blank">MDN Web Docs</a></li>
+                <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a></li>
+                <li><a href="https://css-tricks.com/" target="_blank">CSS-Tricks</a></li>
+            </ul>
+        </aside>
+
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <form action="#" method="post">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2025. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html
